@@ -1013,3 +1013,74 @@ a {
     animation-duration: .01ms !important;
   }
 }
+.hero-art {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    margin: auto;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #10152f;
+    box-shadow: 0 25px 60px rgba(20, 30, 80, 0.2);
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 24px;
+}
+
+@media (max-width: 768px) {
+    .hero-art {
+        max-width: 360px;
+    }
+
+    .hero-photo {
+        height: 430px;
+    }
+}
+
+/* Compact Cognify video preview */
+.project-video {
+  width: 100%;
+  max-width: 320px;
+  height: 150px;
+  margin: 0 0 20px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #17112f;
+  border: 1px solid rgba(120, 90, 200, 0.2);
+}
+
+.project-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/* Project image previews */
+.project-image {
+  width: 100%;
+  height: 180px;
+  margin-bottom: 22px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #111827;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.project:hover .project-image img {
+  transform: scale(1.04);
+}
