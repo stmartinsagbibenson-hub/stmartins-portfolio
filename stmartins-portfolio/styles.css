@@ -1,13 +1,21 @@
 :root {
   color-scheme: dark;
-  --night: #120d02;
-  --cream: #f4f0d8;
-  --gold: #a1996c;
-  --gold-light: #faf6a5;
-  --ink: #171407;
-  --muted: rgba(244, 240, 216, 0.62);
+  --night: #100d1e;
+  --cream: #f4f0ff;
+  --gold: #8b5cf6;
+  --gold-light: #c4b5fd;
+  --ink: #171227;
+  --muted: rgba(244, 240, 255, 0.62);
   --font: "Kanit", sans-serif;
   --display: "Space Grotesk", "Kanit", sans-serif;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/fonts/space-grotesk-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
 }
 
 *, *::before, *::after {
@@ -49,7 +57,7 @@ a:focus-visible {
 
 .hero-title span,
 .section-heading span:not(.period) {
-  background: linear-gradient(180deg, #a1996c 0%, #faf6a5 100%);
+  background: linear-gradient(180deg, #8b5cf6 0%, #e9d5ff 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -84,7 +92,7 @@ a:focus-visible {
   overflow: clip;
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 76% 48%, rgba(161, 153, 108, 0.13), transparent 35%),
+    radial-gradient(ellipse at 76% 48%, rgba(139, 92, 246, 0.2), transparent 35%),
     var(--night);
 }
 
@@ -166,18 +174,18 @@ a:focus-visible {
   letter-spacing: -0.075em;
   text-transform: uppercase;
   white-space: nowrap;
-  text-shadow: 0 0 28px rgba(157, 140, 255, 0.18);
+  text-shadow: 0 0 28px rgba(167, 139, 250, 0.22);
 }
 
 .hero-title span {
   display: inline-block;
   margin-top: 0.2em;
-  background: linear-gradient(105deg, #a18aff 0%, #70e3f1 100%);
+  background: linear-gradient(105deg, #8b5cf6 0%, #c084fc 55%, #e9d5ff 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  -webkit-text-stroke: 0.5px rgba(210, 205, 255, 0.42);
-  filter: drop-shadow(0 0 16px rgba(115, 213, 245, 0.22));
+  -webkit-text-stroke: 0.5px rgba(233, 213, 255, 0.42);
+  filter: drop-shadow(0 0 16px rgba(192, 132, 252, 0.28));
 }
 
 .hero-art {
@@ -189,10 +197,10 @@ a:focus-visible {
   height: min(67vh, 640px);
   min-height: 390px;
   overflow: hidden;
-  border: 1px solid rgba(244, 240, 216, 0.38);
+  border: 1px solid rgba(244, 240, 255, 0.38);
   border-radius: 48% 48% 1.5rem 1.5rem;
-  background: linear-gradient(145deg, #4d4113, #1e1908 60%, #342613);
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42), inset 0 0 50px rgba(250, 246, 165, 0.08);
+  background: linear-gradient(145deg, #4a2674, #1b142d 60%, #32194c);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42), inset 0 0 50px rgba(196, 181, 253, 0.1);
   will-change: transform;
   transition: transform 0.6s ease-in-out;
 }
@@ -228,7 +236,7 @@ a:focus-visible {
 }
 
 .photo-caption small {
-  color: rgba(244, 240, 216, 0.72);
+  color: rgba(244, 240, 255, 0.72);
   font-size: 0.6rem;
   font-weight: 300;
 }
@@ -266,9 +274,9 @@ a:focus-visible {
   outline: 2px solid #e3e3e3;
   outline-offset: -3px;
   border-radius: 999px;
-  background: linear-gradient(123deg, #3a3204 7%, #c9b800 37%, #ede951 72%, #fc7a16 100%);
-  box-shadow: 0 4px 4px rgba(237, 233, 81, 0.25), 4px 4px 12px #5d5618 inset;
-  color: #1a1601;
+  background: linear-gradient(123deg, #291343 7%, #6d28d9 37%, #a78bfa 72%, #e879f9 100%);
+  box-shadow: 0 4px 4px rgba(167, 139, 250, 0.25), 4px 4px 12px #5b21a8 inset;
+  color: #160d25;
   font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -287,7 +295,7 @@ a:focus-visible {
   z-index: 12;
   right: 2.5rem;
   bottom: 7.3rem;
-  color: rgba(244, 240, 216, 0.7);
+  color: rgba(244, 240, 255, 0.7);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
 }
@@ -357,9 +365,9 @@ a:focus-visible {
   width: 420px;
   height: 270px;
   flex: 0 0 420px;
-  border: 1px solid rgba(244, 240, 216, 0.18);
+  border: 1px solid rgba(244, 240, 255, 0.18);
   border-radius: 1rem;
-  background: #211a08;
+  background: #201a33;
   object-fit: cover;
 }
 
@@ -373,7 +381,7 @@ a:focus-visible {
   padding: 7rem 5vw;
   overflow: clip;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(161, 153, 108, 0.08), transparent 55%),
+    radial-gradient(ellipse at 50% 50%, rgba(139, 92, 246, 0.12), transparent 55%),
     var(--night);
 }
 
@@ -433,7 +441,7 @@ a:focus-visible {
 }
 
 .about-copy {
-  color: rgba(244, 240, 216, 0.76);
+  color: rgba(244, 240, 255, 0.76);
   font-size: clamp(0.95rem, 1.35vw, 1.18rem);
   font-weight: 300;
   line-height: 1.8;
@@ -449,7 +457,7 @@ a:focus-visible {
   gap: 0.6rem;
   margin-top: 1.5rem;
   padding-bottom: 0.35rem;
-  border-bottom: 1px solid rgba(244, 240, 216, 0.6);
+  border-bottom: 1px solid rgba(244, 240, 255, 0.6);
   color: var(--cream);
   font-size: 0.9rem;
   font-weight: 500;
@@ -466,7 +474,7 @@ a:focus-visible {
   position: absolute;
   right: 5vw;
   bottom: 2rem;
-  color: rgba(244, 240, 216, 0.12);
+  color: rgba(244, 240, 255, 0.12);
   font-size: clamp(6rem, 18vw, 18rem);
   font-weight: 900;
   line-height: 0.8;
@@ -488,7 +496,7 @@ a:focus-visible {
 }
 
 .capabilities-head .eyebrow {
-  color: #756b26;
+  color: #5b3a9e;
 }
 
 .capabilities-head .section-heading {
@@ -496,7 +504,7 @@ a:focus-visible {
 }
 
 .capability-list {
-  border-top: 1px solid rgba(18, 13, 2, 0.16);
+  border-top: 1px solid rgba(23, 18, 39, 0.16);
 }
 
 .capability {
@@ -505,7 +513,7 @@ a:focus-visible {
   align-items: center;
   gap: clamp(1.5rem, 5vw, 5rem);
   padding: 2rem 0;
-  border-bottom: 1px solid rgba(18, 13, 2, 0.16);
+  border-bottom: 1px solid rgba(23, 18, 39, 0.16);
 }
 
 .cap-no {
@@ -527,7 +535,7 @@ a:focus-visible {
 
 .capability-copy p {
   max-width: 680px;
-  color: rgba(18, 13, 2, 0.7);
+  color: rgba(23, 18, 39, 0.7);
   font-size: clamp(0.95rem, 1.45vw, 1.2rem);
   font-weight: 300;
   line-height: 1.65;
@@ -535,7 +543,7 @@ a:focus-visible {
 
 .cap-tags {
   margin-top: 1rem;
-  color: #756b26;
+  color: #5b3a9e;
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -550,7 +558,7 @@ a:focus-visible {
 
 .disclaimer {
   margin-top: 1.5rem;
-  color: rgba(18, 13, 2, 0.58);
+  color: rgba(23, 18, 39, 0.58);
   font-size: 0.9rem;
   font-weight: 300;
   line-height: 1.6;
@@ -609,7 +617,7 @@ a:focus-visible {
   border: 2px solid var(--cream);
   border-radius: 48px;
   background:
-    radial-gradient(ellipse at 84% 10%, rgba(161, 153, 108, 0.08), transparent 42%),
+    radial-gradient(ellipse at 84% 10%, rgba(139, 92, 246, 0.12), transparent 42%),
     var(--night);
   transform: scale(var(--card-scale));
   transform-origin: top center;
@@ -668,7 +676,7 @@ a:focus-visible {
 }
 
 .live-project-button:hover {
-  background: rgba(244, 240, 216, 0.1);
+  background: rgba(244, 240, 255, 0.1);
 }
 
 .project-main {
@@ -683,9 +691,9 @@ a:focus-visible {
   min-width: 0;
   min-height: 0;
   overflow: hidden;
-  border: 1px solid rgba(244, 240, 216, 0.16);
+  border: 1px solid rgba(244, 240, 255, 0.16);
   border-radius: 38px;
-  background: #211a08;
+  background: #201a33;
 }
 
 .project-visual img,
@@ -710,7 +718,7 @@ a:focus-visible {
 
 .project-copy p {
   max-width: 34rem;
-  color: rgba(244, 240, 216, 0.78);
+  color: rgba(244, 240, 255, 0.78);
   font-size: clamp(1rem, 1.55vw, 1.35rem);
   font-weight: 300;
   line-height: 1.7;
@@ -725,7 +733,7 @@ a:focus-visible {
 
 .tags span {
   padding: 0.45rem 0.75rem;
-  border: 1px solid rgba(244, 240, 216, 0.38);
+  border: 1px solid rgba(244, 240, 255, 0.38);
   border-radius: 999px;
   color: var(--cream);
   font-size: 0.67rem;
@@ -748,7 +756,7 @@ a:focus-visible {
   gap: 4rem;
   margin-inline: auto;
   padding-top: 4rem;
-  border-top: 1px solid rgba(244, 240, 216, 0.24);
+  border-top: 1px solid rgba(244, 240, 255, 0.24);
 }
 
 .contact-copy-block h2 {
@@ -782,7 +790,7 @@ a:focus-visible {
   align-items: center;
   gap: 0.7rem;
   padding-bottom: 0.55rem;
-  border-bottom: 1px solid rgba(244, 240, 216, 0.28);
+  border-bottom: 1px solid rgba(244, 240, 255, 0.28);
   color: var(--cream);
   font-size: clamp(0.85rem, 1.35vw, 1.1rem);
   font-weight: 300;
@@ -810,8 +818,8 @@ a:focus-visible {
   justify-content: space-between;
   gap: 1rem;
   padding: 1.5rem 5vw;
-  border-top: 1px solid rgba(244, 240, 216, 0.14);
-  color: rgba(244, 240, 216, 0.62);
+  border-top: 1px solid rgba(244, 240, 255, 0.14);
+  color: rgba(244, 240, 255, 0.62);
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
