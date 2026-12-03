@@ -1,6 +1,6 @@
 # ST.MARTINS AGBI-BENSON — Portfolio
 
-A responsive personal portfolio built with plain HTML, CSS, and JavaScript. The visual direction is intentionally editorial and restrained: warm neutral surfaces, strong typography, structured project listings, and subtle interactions.
+A responsive personal portfolio built with plain HTML, CSS, and JavaScript. Its visual direction pairs the existing dark portfolio palette, Cognify-inspired Space Grotesk hero lettering, scroll-driven project imagery, and stacked project cards with ST.MARTINS AGBI-BENSON portfolio content.
 
 ## Run locally
 
