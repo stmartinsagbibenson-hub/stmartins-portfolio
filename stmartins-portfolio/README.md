@@ -1,39 +1,38 @@
-# ST.MARTINS AGBI-BENSON — Portfolio
+# ST. Martins Agbi-Benson — Portfolio
 
-A responsive personal portfolio built with plain HTML, CSS, and JavaScript. Its visual direction pairs the existing dark portfolio palette, Cognify-inspired Space Grotesk hero lettering, scroll-driven project imagery, and stacked project cards with ST.MARTINS AGBI-BENSON portfolio content.
+A responsive personal portfolio built with plain HTML, CSS, and JavaScript. The design uses the requested charcoal, black, cyan, navy, electric blue, and white palette with restrained glass panels and cinematic lighting.
 
 ## Run locally
 
-No build tools or package installation are required.
+No build tools or package installation are required. From this directory, run: python -m http.server 5500
 
-From this directory, run:
+Then visit http://localhost:5500.
 
-```powershell
-python -m http.server 5500
-```
+## Update personal details and projects
 
-Then visit `http://localhost:5500`.
+Edit script.js:
+
+- Update the siteConfig object for GitHub, email, WhatsApp, and the contact form endpoint.
+- Change projects to add, edit, or remove project cards. Leave repoUrl empty until a real repository URL is available.
+- Add entries to featuredRepositories to pin selected GitHub repositories. Leave it empty to load the latest public repositories from the GitHub API.
+- Replace portfolio-portrait.jpg to change the profile photograph.
+
+The WhatsApp number is stored in local format and converted to an international wa.me link by the page. The current number is configured as 09163130149.
+
+## Contact form
+
+The form validates its fields in the browser. With formEndpoint empty, it prepares a message in the visitor's configured email app; the visitor must send the message there. To accept submissions directly on the website, set formEndpoint to a JSON-compatible form service endpoint. The site reports an error if that service rejects the request.
 
 ## Deploy to Render
 
-1. Push this folder to a GitHub repository.
-2. In Render, choose **New + → Static Site** and connect the repository.
-3. Set **Root Directory** to the folder containing `index.html` if this is inside a larger repository.
-4. Leave the build command blank (or use `echo "No build required"` if required by the dashboard).
-5. Set **Publish Directory** to `.`.
-6. Deploy.
+1. Connect the repository to a Render Static Site.
+2. Set the root directory to the folder containing index.html.
+3. Leave the build command blank and set the publish directory to the current folder.
+4. Deploy. render.yaml includes the static-site headers.
 
-The included `render.yaml` describes the static site service for Render Blueprint deployment.
+## Content notes
 
-## Before publishing
-
-- Confirm that the WhatsApp, Instagram, Gmail, and GitHub links are correct.
-- The project links currently point to the GitHub profile, not individual repository URLs. Replace them with direct repository links when ready.
-- Review all descriptions to ensure they reflect the current state of each project.
-
-## Files
-
-- `index.html` — page content and structure
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation and current year
-- `render.yaml` — Render static site configuration
+- No employment history, education, certifications, testimonials, or statistics have been invented.
+- Project repository links are left unconfigured until direct URLs are supplied.
+- The GitHub contribution history links to the profile; the repository cards use GitHub's public API and show a loading or error state if it is unavailable.
+- No CV link or download is included.
